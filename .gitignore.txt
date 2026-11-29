@@ -1,0 +1,13 @@
+# 시뮬레이션 결과물
+*.vcd
+*.vvp
+*.wdb
+
+# Vivado 생성 파일
+*.log
+*.jou
+*.cache/
+*.runs/
+*.sim/
+.Xil/
+xsim.dir/
